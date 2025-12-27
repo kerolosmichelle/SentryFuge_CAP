@@ -1,0 +1,67 @@
+.analysis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.analysis-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.analysis-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a5490;
+  margin-bottom: 1.5rem;
+}
+
+.formula-container {
+  margin: 1.5rem 0;
+}
+
+.formula-label {
+  font-weight: 600;
+  color: #1a5490;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.formula {
+  background: #f8f9fa;
+  border-left: 4px solid #1a5490;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+  color: #1a5490;
+}
+
+.formula-vars {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.formula-vars li {
+  padding: 8px 0;
+  padding-left: 0;
+  font-size: 1rem;
+}
+
+.formula-vars li:before {
+  content: none;
+}
+

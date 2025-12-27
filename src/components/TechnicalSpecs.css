@@ -1,0 +1,61 @@
+.specs-table-container {
+  overflow-x: auto;
+  margin: 2rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+}
+
+.specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  min-width: 500px;
+}
+
+.specs-table thead {
+  background: linear-gradient(135deg, #1a5490, #2e7bc4);
+  color: white;
+}
+
+.specs-table th {
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.specs-table td {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.specs-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.specs-table tbody tr:hover {
+  background-color: #f8f9ff;
+}
+
+.specs-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.spec-parameter {
+  font-weight: 600;
+  color: #1a5490;
+  width: 40%;
+}
+
+.spec-value {
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .specs-table th,
+  .specs-table td {
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+  }
+}
+
